@@ -39,7 +39,7 @@ jobs:
           semgrep --config=auto app/starbucks --json > findings/semgrep.json || true
 
       - name: Run Trivy (SCA)
-        uses: aquasecurity/trivy-action@0.28.0
+        uses: aquasecurity/trivy-action@master
         with:
           scan-type: "fs"
           scan-ref: "app/starbucks"
